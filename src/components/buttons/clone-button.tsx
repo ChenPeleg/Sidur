@@ -16,7 +16,7 @@ export const CloneButton = (props: CloneButtonProps) => {
                 onClick={props.cloneClickHandler}
                 size={"small"}
                 sx={{ ...props.sx }}
-                aria-label="delete"
+                aria-label="clone"
             >
                 <ContentCopy />
             </IconButton>
