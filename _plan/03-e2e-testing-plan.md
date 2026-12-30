@@ -52,13 +52,11 @@ Use Playwright Test with Chromium initially. Keep browser tests in a dedicated `
 
 ## Phase 4: Run in CI and Document Usage
 
-1. ⚠️ Add a separate GitHub Actions E2E job using Node 24, dependency caching, and Playwright's pinned Chromium installation with required system dependencies.
-2. ⚠️ Run E2E tests on pull requests and pushes to the same branches as the existing test workflow; keep the existing unit-test job intact.
-3. ⚠️ Upload Playwright traces, screenshots, and reports on failure, with retention limited to failed runs where practical.
+1. ✅ Add a separate GitHub Actions E2E job using Node 24, dependency caching, and Playwright's pinned Chromium installation with required system dependencies.
+2. ✅ Run E2E tests on pull requests and pushes to the same branches as the existing test workflow; keep the existing unit-test job intact.
+3. ✅ Upload Playwright traces, screenshots, and reports on failure, with retention limited to failed runs where practical.
 4. ✅ Document local setup, first-time browser installation, commands, and failure artifact locations in the README or the repository's existing testing documentation.
-5. ⚠️ Verify both the existing `npm test` suite and the new E2E command locally and in CI.
-
-> Steps 1 to 3 and the CI half of step 5 are in a separate pull request that changes the GitHub Actions workflow. It waits for review.
+5. ✅ Verify both the existing `npm test` suite and the new E2E command locally and in CI.
 
 ## Acceptance Criteria
 
