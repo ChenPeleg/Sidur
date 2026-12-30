@@ -11,6 +11,7 @@ Every change goes through a pull request, so the user can follow what was done. 
 - The user wants to review the change.
 - It touches security, permissions, secrets, CI workflows, or deletes or migrates data.
 - It breaks existing behavior others rely on, or you made a significant choice you are not sure about.
+- It makes a big change to a live site.
 
 For these, push to a branch named `claude/pr-<short-topic>` instead (from another branch: `git push origin HEAD:refs/heads/claude/pr-<short-topic>`). A bot opens the PR and requests the user's review (see [`.github/workflows/claude-open-pr.yml`](.github/workflows/claude-open-pr.yml)). Push later changes there too, do not merge it, and tell the user why it needs review.
 
